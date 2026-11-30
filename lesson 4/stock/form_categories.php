@@ -8,7 +8,9 @@
       rel="stylesheet"
       href="./bootstrap-5.3.8-dist/css/bootstrap.min.css"/>
     <link rel="stylesheet" href="icon/css/all.min.css">
-   <script src="Jquery.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="Jquery.js"></script>
+    <style>*{font-family: "phetsarath ot"};</style>
 </head>
 <body>
     <div class="containeeer-fluid mt-5">
@@ -33,13 +35,18 @@
                             placeholder="ກະລູນາປ້ອນຄວາມຄິດເຫັນ"name=""id=""></textarea>
                         </div>
                         <div class="form-group text-center mb4">
+                            <div class="mt-2">
                             <button type="button"class="btn btn-outline-primary">
                                 <i class="fas fa-save"></i>ບັນທືກ</button>
                             <button type="button"class="btn btn-outline-danger">
                                 <i class="fas fa-redo fa -spin"></i>ຍົກເລີກ</button>
+                            </div>
                         </div>
                     </div>
                   </form>
+                 </div>
+                 <div class="card-footer">
+                 <div class="show"></div>
                  </div>
                 </div>
             </div>
