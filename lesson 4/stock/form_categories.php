@@ -4,16 +4,45 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>*{font-family:'phetsarath ot'}</style>
     <link
       rel="stylesheet"
       href="./bootstrap-5.3.8-dist/css/bootstrap.min.css"/>
     <link rel="stylesheet" href="icon/css/all.min.css">
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-    <script src="Jquery.js"></script>
-    <style>*{font-family: "phetsarath ot"};</style>
+  <script src="Jquery.js"></script>
+<script>
+  $(function () {
+    $("#save").click(function () {
+      var name = $("#cate_name").val();
+      var remark = $("#remark").val();
+
+      if (!name) {
+        Swal.fire({
+          title: "ບັນທຶກຂໍ້ມູນບໍ່ໄດ້",
+          icon: "error",
+          text: "ກະລຸນາປ້ອນປະເພດສິນຄ້າ",
+          confirmButtonText: "OK",
+          width: "200px"
+        });
+      } else {
+        $.get(
+          "insert_categories.php",
+          {
+            name: name,
+            remark: remark
+          },
+          function (output) {
+            $(".show").html(output);
+          }
+        );
+      }
+    });
+  });
+</script>
 </head>
 <body>
-    <div class="containeeer-fluid mt-5">
+    <div class="containeeer-fluid mt-4">
         <div class="row">
             <div class="col-md-4"></div>
             <div class="col-md-4">
@@ -36,7 +65,7 @@
                         </div>
                         <div class="form-group text-center mb4">
                             <div class="mt-2">
-                            <button type="button"class="btn btn-outline-primary">
+                            <button type="button"class="btn btn-outline-primary"id="save">
                                 <i class="fas fa-save"></i>ບັນທືກ</button>
                             <button type="button"class="btn btn-outline-danger">
                                 <i class="fas fa-redo fa -spin"></i>ຍົກເລີກ</button>
