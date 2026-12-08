@@ -22,7 +22,7 @@
           var a = $("#room_number").val();
           var b = $("#room_type").val();
           var c = $("#price").val();
-          var d = $("input[name='status']:checked").val();
+          var d = $("input[='status']:checked").val();
           if(a==""){
             alert("ກະລຸນາປ້ອນເບີຫ້ອງ");
           }else if(b==""){
@@ -50,7 +50,7 @@
           var a=$("#room_number").val();
           var b=$("#room_type").val();
           var c=$("#price").val();
-          var d=$("input[name='status']:checked").val();
+          var d=$("input[='status']:checked").val();
           $("#show").html("");
          })
       });
