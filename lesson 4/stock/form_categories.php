@@ -42,7 +42,7 @@
 </script>
 </head>
 <body>
-    <div class="containeeer-fluid mt-4">
+    <div class="container-fluid mt-4">
         <div class="row">
             <div class="col-md-4"></div>
             <div class="col-md-4">

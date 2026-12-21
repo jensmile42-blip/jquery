@@ -39,7 +39,7 @@
 </head>
 <body>
     <?php
-    include('connect.php');
+    include('../connect.php');
     $cate_id = mysqli_real_escape_string($conn, $_GET['cate_id'] ?? '');
     $data = null;
 

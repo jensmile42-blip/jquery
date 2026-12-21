@@ -1,6 +1,6 @@
 
 <?php
-include("connect.php");
+include("../connect.php");
 
 $pro_id   =  $_GET["pro_id"] ?? "";
 $pro_name =  $_GET["pro_name"] ?? "";
@@ -17,7 +17,9 @@ if ($check <> 0) {
     echo "<script>
         Swal.fire({
             icon: 'error',
-            title: 'ລະຫັດສີນຄ້ານີ້ມີເເລ້ວ'
+            title: 'ລະຫັດສີນຄ້ານີ້ມີເເລ້ວ',
+            width:'350px'
+            
         });
     </script>";
 } else {
@@ -29,8 +31,13 @@ if ($check <> 0) {
         echo "<script>
             Swal.fire({
                 icon: 'success',
-                title: 'ບັນທືກຂໍ້ມູນສຳເລັດ'
-            });
+                title: 'ບັນທືກຂໍ້ມູນສຳເລັດ',
+                width:'350px',
+            })
+
+             window.setTimeout(function(){
+    location='select_products.php';
+    },1500);
         </script>";
     } else {
         echo "ບັນທືກຂໍ້ມູນຫຼົ້ມເຫຼວ " . mysqli_error($conn);

@@ -33,6 +33,7 @@
                         position: "top",
                         icon: "warning",
                         title: "ເລືອກປະເພດສິນຄ້າ",
+                        width:"360px",
                         showConfirmButton: false,
                         timer: 1500
                     });
@@ -41,6 +42,7 @@
                         position: "top",
                         icon: "warning",
                         title: "ປ້ອນຊື່ສິນຄ້າ",
+                        width:"360px",
                         showConfirmButton: false,
                         timer: 1500
                     });
@@ -49,6 +51,7 @@
                         position: "top",
                         icon: "warning",
                         title: "ປ້ອນຈຳນວນ",
+                         width:"360px",
                         showConfirmButton: false,
                         timer: 1500
                     });
@@ -57,6 +60,7 @@
                         position: "top",
                         icon: "warning",
                         title: "ປ້ອນລາຄາຊື້",
+                         width:"360px",
                         showConfirmButton: false,
                         timer: 1500
                     });
@@ -65,6 +69,7 @@
                         position: "top",
                         icon: "warning",
                         title: "ປ້ອນລາຄາຂາຍ",
+                         width:"360px",
                         showConfirmButton: false,
                         timer: 1500
                     });
@@ -87,7 +92,7 @@
 </head>
 <body>
     <?php
-    include('connect.php');
+    include('../connect.php');
     $pro_id = mysqli_real_escape_string($conn, $_GET['pro_id'] ?? '');
     $data = null;
 

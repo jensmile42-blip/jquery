@@ -33,7 +33,7 @@
               icon: "error",
               text: "ກົດ OK ເພື່ອດຳເນີນການຕໍ່",
               confirmButtonText: "OK",
-              width: "300px",
+              width: "350px",
             });
           } else if (!cate_id) {
             Swal.fire({
@@ -41,7 +41,7 @@
               icon: "warning",
               text: "ກົດ OK ເພື່ອດຳເນີນການຕໍ່",
               confirmButtonText: "OK",
-              width: "300px",
+              width: "350px",
             });
           } else if (!pro_name) {
             Swal.fire({
@@ -49,7 +49,7 @@
               icon: "warning",
               text: "ກົດ OK ເພື່ອດຳເນີນການຕໍ່",
               confirmButtonText: "OK",
-              width: "300px",
+              width: "350px",
             });
           } else if (!qty) {
             Swal.fire({
@@ -57,7 +57,7 @@
               icon: "warning",
               text: "ກົດ OK ເພື່ອດຳເນີນການຕໍ່",
               confirmButtonText: "OK",
-              width: "300px",
+              width: "350px",
             });
           } else if (!bprice) {
             Swal.fire({
@@ -65,7 +65,7 @@
               icon: "warning",
               text: "ກົດ OK ເພື່ອດຳເນີນການຕໍ່",
               confirmButtonText: "OK",
-              width: "300px",
+              width: "350px",
             });
           } else if (!sprice) {
             Swal.fire({
@@ -73,7 +73,7 @@
               icon: "warning",
               text: "ກົດ OK ເພື່ອດຳເນີນການຕໍ່",
               confirmButtonText: "OK",
-              width: "300px",
+              width: "350px",
             });
           } else {
             $.get(
@@ -124,7 +124,7 @@
                       <select class="form-control" id="cate_id">
                         <option value="">ເລື່ອກປະເພດສີນຄ້າ</option>
                         <?php
-                          include("connect.php");
+                          include("../connect.php");
                           $sql = mysqli_query($conn, "select * from categories");
                           while ($data = mysqli_fetch_array($sql)) {
                         ?>

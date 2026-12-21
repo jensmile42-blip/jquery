@@ -11,28 +11,30 @@
     <style>*{font-family: "phetsarath ot"};</style>
     <script>
         $(function() {
-            $(".delete").on("click",function (e) {
-                e.preventDefualt();
-                const href=$(this).altr("href")
+           $(".delete").on("click", function (e) {
+                e.preventDefault();
+                const href = $(this).attr("href");
                 Swal.fire({
-                    title:"ທ່ານຕ້ອງການລົບຂໍ້ມູນລືບໍ່",
-                    icon:"error",
-                    showCancelButton:true,
-                    confirmButtonColor:"#3085d6",
-                    connecelButtonColor:"#d33",
-                    comfirmButton:"OK",
-                }).then(result)=>{
-                    if(result.value){
-                        docomment.location.href=href;
+                    title: "ທ່ານຕ້ອງການລົບຂໍ້ມູນຫຼືບໍ່!",
+                    icon: "error",
+                    showCancelButton: true,
+                    confirmButtonColor: "#3085d6",
+                    cancelButtonColor: "#d33",
+                    confirmButtonText: "OK",
+                    cancelButtonText: "ຍົກເລີກ",
+                    width:'360px'
+                }).then((result) => {
+                    if (result.isConfirmed) {
+                        document.location.href = href;
                     }
-                }
-            })
+                });
+            });
         })
     </script>
 </head>
 <body>
    <?php
-    include("connect.php");
+    include("../connect.php");
     $sql = mysqli_query($conn, "SELECT * FROM categories");
     ?>
     <div class="container-fluid mt-3">
@@ -40,6 +42,12 @@
             <div class="card-header bg-success text-light text-center">
                 <h3>ລາຍງານຂໍ້ມູນປະເພດສິນຄ້າ</h3>
             </div>
+
+             <div class=" mt-2 ms-3">
+                    <a href="form_categories.php"class="btn btn-outline-warning add ">
+                        <b class="me-1">ເພີ່ມຂໍ້ມູນ</b><i class="fas fa-plus"></i></a>
+                </div>
+
             <div class="card-body">
                 <table class="table table-hover table-striped table-bordered table-sm">
                     <tr>
